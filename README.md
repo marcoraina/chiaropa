@@ -1,109 +1,116 @@
-# 🏛️ ChiaroPA - AI per la Trasparenza Amministrativa
+# ChiaroPA - Sistema di Semplificazione degli Atti Amministrativi tramite Intelligenza Artificiale
 
-> Prototipo di piattaforma per la semplificazione degli atti della Pubblica Amministrazione italiana tramite IA.
+> Piattaforma prototipale per la trasformazione digitale della comunicazione tra Pubblica Amministrazione e cittadini mediante Natural Language Processing.
 
-![Landing Page](public/demo/landing.png)
+## Contesto e Motivazione
 
-## 🎯 Il Problema
+Gli atti amministrativi italiani presentano caratteristiche linguistiche che ne limitano significativamente l'accessibilità: terminologia specialistica, strutture sintattiche complesse e riferimenti normativi impliciti. ChiaroPA propone un approccio basato su Large Language Models per generare versioni semplificate mantenendo la conformità normativa e tracciabilità delle elaborazioni.
 
-Gli atti amministrativi italiani sono scritti in "burocratese" incomprensibile. ChiaroPA usa l'IA per tradurli in linguaggio semplice, mantenendo la compliance normativa.
+## Architettura Funzionale
 
-## ✨ Caratteristiche
+### Modulo Cittadino
 
-### Per i Cittadini
-- 📤 Upload documenti (PDF, foto, testo)
-- 🤖 Semplificazione automatica con AI
-- ♿ Accessibile (modalità alto contrasto)
-- 🔒 Privacy-first (no storage dati sensibili)
+- Acquisizione documenti multi-formato (PDF, immagini, testo libero)
+- Pipeline di semplificazione automatizzata con supervisione AI
+- Interfaccia conforme a linee guida WCAG 2.1 AA
+- Elaborazione locale senza persistenza di dati sensibili
 
-### Per la PA
-- 🔌 Integrazione Protocollo (simulato)
-- 📦 Elaborazione in blocco (50+ atti)
-- ✅ Validazione umana obbligatoria
-- 📊 Metriche e audit trail
-- 🌐 Pubblicazione multi-canale
+### Modulo Amministrativo
 
-![Risultato](public/demo/citizen-result.png)
+- Integrazione con sistemi di protocollo informatico (layer simulato)
+- Workflow di elaborazione batch per volumi elevati (50+ documenti)
+- Sistema di validazione umana obbligatoria (human-in-the-loop)
+- Registrazione operazioni per audit e compliance
+- Pubblicazione multi-canale verso portali istituzionali
 
-## 🛠️ Tecnologie
+## Stack Tecnologico
 
-- **Frontend**: React 18
-- **UI**: Tailwind CSS + Lucide Icons
-- **AI**: Claude API (simulato)
-- **Compliance**: GDPR, AI Act EU, PNRR
+**Frontend**: React 18 con Vite  
+**Styling**: Tailwind CSS 3.x  
+**Icons**: Lucide React  
+**AI Backend**: Claude API (Anthropic) - ambiente simulato  
+**Compliance Framework**: GDPR, AI Act EU, requisiti PNRR
 
-## 🚀 Avvio Rapido
+## Installazione e Configurazione
 ```bash
-# Clona il repository
-git clone https://github.com/TUOUSERNAME/chiaropa.git
+# Clonazione repository
+git clone https://github.com/marcoraina/chiaropa.git
 
-# Installa
+# Installazione dipendenze
 cd chiaropa
 npm install
 
-# Avvia
+# Avvio ambiente di sviluppo
 npm run dev
 ```
 
-Apri http://localhost:5173
+L'applicazione sarà disponibile su `http://localhost:5173`
 
-## 🗺️ Roadmap
+## Roadmap di Sviluppo
 
-### ✅ v1.0 - Completato
-- [x] Interfaccia doppia (Cittadino/Admin)
-- [x] UI responsive e accessibile
-- [x] Workflow completo simulato
-- [x] Elaborazione in blocco
-- [x] Validazione umana
+### Versione 1.0 (Attuale)
+- Interfaccia utente completa per entrambi i profili
+- Design system responsive e accessibile
+- Simulazione completa dei workflow principali
+- Sistema di elaborazione batch
+- Meccanismo di validazione umana
 
-### 🚧 v1.1 - Prossimamente
-- [ ] Backend Node.js reale
-- [ ] Integrazione Claude API vera
-- [ ] Database per audit trail
-- [ ] Autenticazione SPID test
+### Versione 1.1 (Q2 2025)
+- Backend Node.js con Express
+- Integrazione effettiva Claude API
+- Database relazionale per audit trail
+- Ambiente di test con autenticazione SPID
 
-### 🔮 v2.0 - Futuro
-- [ ] OCR reale
-- [ ] Multi-lingua (DE, FR)
-- [ ] Dashboard analytics
-- [ ] App mobile
+### Versione 2.0 (Q4 2025)
+- Engine OCR per documenti scannerizzati
+- Supporto multilingua (tedesco, francese)
+- Dashboard analytics con metriche di performance
+- Applicazione mobile (iOS/Android)
 
-## 💡 Perché Questo Progetto?
+## Razionale del Progetto
 
-Ho creato ChiaroPA per esplorare l'applicazione pratica dell'IA nella PA italiana. 
+ChiaroPA nasce dall'esigenza di esplorare l'applicazione pratica dei Large Language Models nel contesto della Pubblica Amministrazione italiana, con particolare attenzione a:
 
-Mi interessava:
-- Bilanciare automazione e controllo umano
-- Progettare UX che rispettino GDPR e AI Act
-- Stimare costi/benefici di un sistema AI-assisted
+- **Governance AI**: Definizione di meccanismi di controllo umano su sistemi automatizzati
+- **Privacy by Design**: Progettazione di interfacce conformi a GDPR e AI Act europeo
+- **Sostenibilità Economica**: Analisi costi/benefici di sistemi AI-assisted nella PA
+- **User Experience**: Semplificazione dell'interazione cittadino-amministrazione
 
-![Admin Dashboard](public/demo/admin-dashboard.png)
+## Limitazioni e Disclaimer
 
-## ⚠️ Limitazioni
+Il presente progetto costituisce un **prototipo funzionale** a scopo dimostrativo:
 
-Questo è un **prototipo**:
-- Le risposte AI sono simulate
-- Nessun backend reale
-- SPID mockato
-- Non testato in produzione
+- Le elaborazioni AI sono simulate tramite template predefiniti
+- Non è presente un backend persistente
+- L'autenticazione SPID è mockup
+- Non è stato sottoposto a testing in ambiente di produzione
+- Non sostituisce consulenza legale o amministrativa
 
-## 📄 Licenza
+## Conformità Normativa
 
-MIT License
+Il sistema è stato progettato tenendo conto di:
 
-## 🤝 Contributi
+- Regolamento UE 2016/679 (GDPR)
+- Linee guida AgID per l'accessibilità
+- Proposta di regolamento AI Act (EU 2021/0106)
+- Requisiti PNRR per la digitalizzazione della PA
 
-Progetto personale, ma accetto:
-- 🐛 Segnalazioni bug
-- 💡 Suggerimenti UX
-- 🔧 Pull requests
+## Licenza
+
+Rilasciato sotto licenza MIT. Consultare il file LICENSE per i dettagli.
+
+## Contributi
+
+Il progetto accoglie contributi secondo le seguenti modalità:
+
+- **Issue tracking**: Segnalazione bug e richieste di funzionalità
+- **Pull requests**: Miglioramenti codice previa discussione
+- **Documentazione**: Proposte di integrazione della documentazione tecnica
+
+## Contatti
+
+Progetto sviluppato a titolo personale, non affiliato con enti pubblici o istituzioni.
 
 ---
 
-*Progetto personale, non affiliato con enti pubblici*
-```
-
-6. **Incolla** tutto nel file (click dentro il file + `Ctrl+V`)
-7. **IMPORTANTE**: Trova questa riga (circa riga 47):
-```
-   git clone https://github.com/marcoraina/chiaropa.git
+**Nota**: Questo è un progetto di ricerca personale finalizzato all'esplorazione di tecnologie emergenti nel contesto della trasformazione digitale della Pubblica Amministrazione.
