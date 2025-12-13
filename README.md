@@ -2,6 +2,8 @@
 
 > Piattaforma prototipale per la trasformazione digitale della comunicazione tra Pubblica Amministrazione e cittadini mediante Natural Language Processing.
 
+![Landing Page](public/demo/landing.png)
+
 ## Contesto e Motivazione
 
 Gli atti amministrativi italiani presentano caratteristiche linguistiche che ne limitano significativamente l'accessibilità: terminologia specialistica, strutture sintattiche complesse e riferimenti normativi impliciti. ChiaroPA propone un approccio basato su Large Language Models per generare versioni semplificate mantenendo la conformità normativa e tracciabilità delle elaborazioni.
@@ -22,6 +24,8 @@ Gli atti amministrativi italiani presentano caratteristiche linguistiche che ne 
 - Sistema di validazione umana obbligatoria (human-in-the-loop)
 - Registrazione operazioni per audit e compliance
 - Pubblicazione multi-canale verso portali istituzionali
+
+![Risultato Semplificazione](public/demo/citizen-result.png)
 
 ## Stack Tecnologico
 
@@ -66,6 +70,8 @@ L'applicazione sarà disponibile su `http://localhost:5173`
 - Supporto multilingua (tedesco, francese)
 - Dashboard analytics con metriche di performance
 - Applicazione mobile (iOS/Android)
+
+![Admin Dashboard](public/demo/admin-dashboard.png)
 
 ## Razionale del Progetto
 
